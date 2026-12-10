@@ -1,0 +1,122 @@
+/*Confugurações Gerais*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f1f4f2;
+    color: #222;
+    line-height: 1.6;
+
+}
+
+/* Cabeçalho */
+header {
+    background: #063b25;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+font-size: 36px;
+margin-bottom: 10px;
+}
+
+/* Menu */
+nav {
+     background: #087443;   
+     padding: 15px;
+     text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #b8ffca;
+}
+
+/*Conteúdo Principal */
+main {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px
+    rgba(0,0,0,0.08);
+}
+
+section h2 {
+    color: #087443;
+    margin-bottom: 15px;
+}
+
+/* imagens */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+/* Listas */
+ul, ol {
+    Margin-left: 25px;
+}
+
+/* Rodapé */
+footer {
+background: 063b25;
+color: white;
+text-align: center;
+padding: 20px;
+margin-top: 30px;
+}
+
+/*Celulares */
+@media(max-widht: 600px) {
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+main {
+    padding: 12px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>O Mundo do Futebol</title>
+    <link rel="stylesheet" 
+    href="style.css">
+</head>
+
+<body>
+    
+    <h1>Mundo do futebol</h1>
+
+    <p>A copa do mundo reúne seleções de vários países.
+    Todos entram em campo com o sonho de conquistar o Título </p>
+    
+    <h2>Como funciona</h2>
+
+    <p>As seleções disputam partidas e tentam avançar 
+    nas fases até chegar á grande final.</p>
+
+    <h2>Curiosidades</h2>
+
+    </ul>
+        <li>A primeira copa foi em 1930 no Uruguai.</li>
+        <li>O brasil tem 5 títulos mundias.</li>
+        <li>A competição acontece a cada 4 anos.</li>
+        </li>San Marino nunca jogou a copa.</li>
+    </ul>
+
+    <h2>Países campeões</h2>
+
+    <table border="1">
+        <tr>
+            <th>País</th>
+            <th>Títulos</th>
+         </tr>
+         <tr>
+            <td>Brasil</td>
+            <td>5</td>
+        </tr>
+        <tr>
+            <td>Alemanha</td>
+            <td>4</td>
+        </tr>
+        <tr>
+            <td>itália</td>
+            <td>4</td>
+        </tr>
+        <tr>
+            <td>Argentina</td>
+            <td>3</td>
+        </tr>    
+        <tr>
+            <td>Espanha</td>
+            <td>2</td>
+        </tr>
+        <tr>
+            <td>França</td>
+            <td>2</td>
+         </tr>
+         <tr>
+            <td>Uruguai</td>
+            <td>2</td>
+         </tr>
+         <tr>   
+            <td>inglaterra</td> 
+            <td>1</td>
+        </tr>
+      </table>
+      
+      <h2> Quem será o campeão</h2>
+
+      <p>Clique no botão para descobrir um possível campeão!</p>
+
+      <button onclicks="sortearpais()">Sortear país</button>
+
+      <p id="resultado"></p>
+
+      <Script>
+        function sortearPais() {
+
+            let paises = [
+                "Brasil" ,
+                "Argentina" ,
+                "França" ,
+                "San marino" ,
+                "Cabo verde" ,
+                "inglaterra" ,
+                "Espanha" ,
+                "Uruguai" ,
+                "itália",
+                "Alemanha"
+        ];
+
+        let numero = Math.floor(Math.random() * paises.length);
+
+        document.getElementById("Resultado").innerHTML =
+        "Meu palpite é: " + paises[numero] + "!";
+        }  
+    </script>
+
+    <h2>Minha opnião</h2>
+      
+    <p> O futebol é o melhor esporte que existe.
+       A copa do mundo é especial porque reúne torcedores de diferentes países.</p>
+
+       <p>Feito por: Matheus Davi</p>
+
+       </body>
+       </html>
+      
+
+
+
+
+
